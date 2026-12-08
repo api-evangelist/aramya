@@ -72,6 +72,10 @@ Aramya is a direct-to-consumer (D2C) women's ethnic wear brand from India, opera
 
 Everything profiled for Aramya is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aramya/](https://apis.io/providers/aramya/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Aramya Shopping API](https://apis.io/apis/aramya/aramya-shopping-api/) — Aramya provides a shopping surface but does not publish a public developer API. The llms.txt describes its shopping capabilities for AI assistants.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -94,7 +98,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 11.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 11.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -103,7 +107,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 21.1 |
+| Access clarity | 29.8 |
 
 **Agent readiness 0.0** — human-only
 
@@ -128,8 +132,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aramya/](https://apis.io/providers/aramya/).
 
